@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Amreen Banu · Portfolio</title>
+  <meta name="description" content="Portfolio of Banu, Amreen — Programmer Analyst Trainee specializing in .NET Web API and Angular." />
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Accessibility: skip link -->
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container header__inner">
+      <a href="#home" class="brand">
+        <span class="brand__logo" aria-hidden="true">AB</span>
+        <span class="brand__text">Amreen</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="nav-list">☰</button>
+        <ul id="nav-list" class="nav__list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle theme">🌙</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="home" class="section hero" aria-label="Hero">
+      <div class="container grid grid--2">
+        <div class="hero__content">
+          <p class="kicker">Hello, I'm</p>
+          <h1 class="hero__title"> <span class="accent">Amreen Banu</span></h1>
+          <p class="hero__subtitle">Programmer Analyst · .NET Web API & Angular</p>
+          <p class="hero__desc">I build clean, accessible, and performant web applications with delightful micro‑interactions and thoughtful UX.</p>
+          <div class="hero__ctas">
+            <a href="#projects" class="btn btn--primary">View Projects</a>
+            <!-- <a href="assets/Amreen_Resume.pdf" class="btn btn--secondary" download>Download Résumé</a> -->
+          </div>
+          <ul class="hero__tags" aria-label="Key skills">
+            <li>.NET Web API</li>
+            <li>Angular</li>
+            <li>SQL</li>
+            <li>Azure (Basics)</li>
+            <li>Swagger</li>
+          </ul>
+        </div>
+        <div class="hero__visual">
+          <div class="profile-card">
+            <img src="assets/profile.svg" alt="Amreen Banu profile" />
+          </div>
+          <div class="decor decor--1" aria-hidden="true"></div>
+          <div class="decor decor--2" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container grid grid--2">
+        <div>
+          <h2 id="about-title" class="section__title">About Me</h2>
+          <p class="lead">I'm a developer who enjoys turning ideas into usable products with a focus on clarity, simplicity, and smooth experiences.</p>
+          <p>My recent work includes building full‑stack projects with <strong>.NET Web API</strong> and <strong>Angular</strong>, implementing role‑based authentication, Swagger‑documented endpoints, and clean repository patterns. I'm continuously leveling up with Azure fundamentals and modern front‑end practices.</p>
+          <ul class="list">
+            <li>Location: Hyderabad, India</li>
+            <li>Current Role: Programmer Analyst at Cognizant</li>
+            <li>Interests: Clean architecture, UI motion, developer tools</li>
+          </ul>
+          <div class="about__actions">
+            <a href="#contact" class="btn btn--primary">Let's Collaborate</a>
+          </div>
+        </div>
+        <div class="about__aside">
+          <div class="card glass tech-stack">
+            <h3>Tech Stack</h3>
+            <div class="chips">
+              <span class="chip">C#</span>
+              <span class="chip">.NET Web API</span>
+              <span class="chip">Entity Framework</span>
+              <span class="chip">Angular</span>
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">TypeScript</span>
+              <span class="chip">SQL Server</span>
+              <span class="chip">Swagger</span>
+              <span class="chip">Core Java</span>
+             <span class="chip">GitHub</span>
+              <span class="chip">Azure (Sandbox)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- Skills -->
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 id="skills-title" class="section__title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Angular</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar"><span style="--value:85%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">HTML/CSS</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-bar"><span style="--value:90%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-percent">78%</span>
+            </div>
+            <div class="skill-bar"><span style="--value:80%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">TypeScript</span>
+              <span class="skill-percent">78%</span>
+            </div>
+            <div class="skill-bar"><span style="--value:78%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">.NET Web API</span>
+              <span class="skill-percent">82%</span>
+            </div>
+            <div class="skill-bar"><span style="--value:82%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">C#</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-bar"><span style="--value:80%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Entity Framework</span>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-bar"><span style="--value:75%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">SQL Server</span>
+              <span class="skill-percent">78%</span>
+            </div>
+            <div class="skill-bar"><span style="--value:78%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Azure</span>
+              <span class="skill-percent">60%</span>
+            </div>
+            <div class="skill-bar"><span style="--value:60%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Swagger/OpenAPI</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar"><span style="--value:85%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Core Java</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-bar"><span style="--value:80%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">GitHub</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-bar"><span style="--value:80%"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+
+    <!-- Projects -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title" class="section__title">Featured Projects</h2>
+        <div class="projects grid grid--3">
+
+          <article class="card project" tabindex="0">
+            <div class="card__media" aria-hidden="true"></div>
+            <div class="card__content">
+              <h3>Travel And Hospitality Management System</h3>
+              <p>Full‑stack app with .NET Web API & Angular. Role‑based login for Admin/User, CRUD for hotels, flights and packages with clean repository pattern.</p>
+              <ul class="tags"><li>.NET</li><li>Angular</li><li>REST</li></ul>
+              <div class="card__actions"><a href="#" class="btn btn--sm">Demo</a><a href="#" class="btn btn--sm">Source</a></div>
+            </div>
+          </article>
+
+          <article class="card project" tabindex="0">
+            <div class="card__media" aria-hidden="true"></div>
+            <div class="card__content">
+              <h3>React News App</h3>
+              <p>Role‑based login with separate User/Admin controllers, secure data access, and Swagger docs.</p>
+              <ul class="tags"><li>.NET</li><li>Swagger</li><li>Auth</li></ul>
+              <div class="card__actions"><a href="#" class="btn btn--sm">Demo</a><a href="#" class="btn btn--sm">Source</a></div>
+            </div>
+          </article>
+
+          <article class="card project" tabindex="0">
+            <div class="card__media" aria-hidden="true"></div>
+            <div class="card__content">
+              <h3>Hotel Booking System</h3>
+              <p>Admin UI supports full CRUD with Angular. Clean UI with cards and micro‑interactions.</p>
+              <ul class="tags"><li>Angular</li><li>UI</li><li>CRUD</li></ul>
+              <div class="card__actions"><a href="#" class="btn btn--sm">Demo</a><a href="#" class="btn btn--sm">Source</a></div>
+            </div>
+          </article>
+
+          <article class="card project" tabindex="0">
+            <div class="card__media" aria-hidden="true"></div>
+            <div class="card__content">
+              <h3>eCommerce (Role‑based)</h3>
+              <p>Admin Panel with management tables; User Panel with safe‑read permissions; Swagger authorize enabled.</p>
+              <ul class="tags"><li>.NET</li><li>Angular</li><li>AuthZ</li></ul>
+              <div class="card__actions"><a href="#" class="btn btn--sm">Demo</a><a href="#" class="btn btn--sm">Source</a></div>
+            </div>
+          </article>
+
+          <article class="card project" tabindex="0">
+            <div class="card__media" aria-hidden="true"></div>
+            <div class="card__content">
+              <h3>Clothing SQL Project</h3>
+              <p>Tables, joins, procedures, transactions, and error handling—solid SQL practice.</p>
+              <ul class="tags"><li>SQL</li><li>Procedures</li><li>Transactions</li></ul>
+              <div class="card__actions"><a href="#" class="btn btn--sm">Demo</a><a href="#" class="btn btn--sm">Source</a></div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section" aria-labelledby="exp-title">
+      <div class="container">
+        <h2 id="exp-title" class="section__title">Experience</h2>
+        <div class="timeline">
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <h3>Cognizant</h3>
+              <p>Programmer Analyst · 2025</p>
+              <p>Working on .NET Web API and Angular projects with a focus on clean architecture and maintainability.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section" data-animate="fade-up" aria-labelledby="edu-title">
+      <div class="container">
+        <h2 id="edu-title" class="section__title">Education</h2>
+        <div class="timeline">
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <h3>Bachelor of Technology — CSE</h3>
+              <p class="muted">Navodaya Institute of Technology Raichur • 2021 — 2025</p>
+              <p>Foundation in data structures, algorithms, DBMS, networking, and software engineering.</p>
+            </div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <h3>Intermediate </h3>
+              <p class="muted">Al-Kareem PU College Raichur • 2018 — 2020</p>
+              <p>Focused on Mathematics, Physics and Science.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container grid grid--2">
+        <div>
+          <h2 id="contact-title" class="section__title">Get in Touch</h2>
+          <p class="lead">Have an opportunity, a question, or just want to say hello? I'd love to hear from you.</p>
+          <ul class="list">
+            <li>Email: <a href="mailto:amreenkhanrcr@gmail.com">amreenkhanrcr@gmail.com</a></li>
+            <li>GitHub: <a href="https://github.com/amreen556" target="_blank" rel="noopener">github.com/amreen556</a></li>
+            <li>LinkedIn: <a href="https://linkedin.com/in/amreen" target="_blank" rel="noopener">linkedin.com/in/amreen</a></li>
+          </ul>
+        </div>
+        <form class="card glass contact" id="contact-form" aria-label="Contact form">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required placeholder="Your name" />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required placeholder="Your email" />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" required placeholder="How can I help?" rows="5"></textarea>
+          </label>
+          <button type="submit" class="btn btn--primary">Send</button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Amreen Banu · Built with ♥ using HTML, CSS & JS</p>
+      <a href="#home" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
